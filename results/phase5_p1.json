@@ -1,0 +1,102 @@
+{
+ "p1_img": {
+  "model": "img",
+  "pipeline": "p1",
+  "name": "p1_img_s1",
+  "full": {
+   "macroF1": 0.7227561327561328,
+   "acc": 0.7006369426751592
+  },
+  "half_imports": {
+   "macroF1": 0.7227561327561328,
+   "acc": 0.7006369426751592
+  },
+  "no_imports": {
+   "macroF1": 0.7227561327561328,
+   "acc": 0.7006369426751592
+  },
+  "latency_bs1_ms_median": 0.8749957196414471,
+  "latency_bs1_ms_p95": 1.1390860425308347,
+  "throughput_bs32_samples_per_s": 12399.810453235288,
+  "inference_peak_VRAM_GB": 0.194374656,
+  "params_total_M": 11.307993,
+  "trainable_params_M": 11.307993,
+  "train_peak_VRAM_GB": 0.602731008,
+  "train_time_s": 21.050214290618896
+ },
+ "p1_api": {
+  "model": "api",
+  "pipeline": "p1",
+  "name": "p1_api_s0.3",
+  "full": {
+   "macroF1": 0.7902592515843291,
+   "acc": 0.7834394904458599
+  },
+  "half_imports": {
+   "macroF1": 0.6822712255453675,
+   "acc": 0.6496815286624203
+  },
+  "no_imports": {
+   "macroF1": 0.004790419161676647,
+   "acc": 0.06369426751592357
+  },
+  "latency_bs1_ms_median": 1.9485082011669874,
+  "latency_bs1_ms_p95": 2.054501697421074,
+  "throughput_bs32_samples_per_s": 1590.0298799477807,
+  "inference_peak_VRAM_GB": 0.538218496,
+  "params_total_M": 66.861081,
+  "trainable_params_M": 0.498201,
+  "train_peak_VRAM_GB": 1.359217664,
+  "train_time_s": 120.72647786140442
+ },
+ "p1_concat": {
+  "model": "concat",
+  "pipeline": "p1",
+  "name": "p1_concat_s1",
+  "full": {
+   "macroF1": 0.7856718223403822,
+   "acc": 0.7261146496815286
+  },
+  "half_imports": {
+   "macroF1": 0.7363526615372459,
+   "acc": 0.6624203821656051
+  },
+  "no_imports": {
+   "macroF1": 0.5967043702771258,
+   "acc": 0.535031847133758
+  },
+  "latency_bs1_ms_median": 2.8228319715708494,
+  "latency_bs1_ms_p95": 2.867597108706832,
+  "throughput_bs32_samples_per_s": 1399.1373360055322,
+  "inference_peak_VRAM_GB": 0.618288128,
+  "params_total_M": 78.162393,
+  "trainable_params_M": 11.799513,
+  "train_peak_VRAM_GB": 1.761463808,
+  "train_time_s": 57.48151612281799
+ },
+ "p1_fusion": {
+  "model": "fusion",
+  "pipeline": "p1",
+  "name": "p1_fusion_s0.3",
+  "full": {
+   "macroF1": 0.7704833412201834,
+   "acc": 0.7388535031847133
+  },
+  "half_imports": {
+   "macroF1": 0.7749837297205717,
+   "acc": 0.7388535031847133
+  },
+  "no_imports": {
+   "macroF1": 0.650973264283609,
+   "acc": 0.6305732484076433
+  },
+  "latency_bs1_ms_median": 3.7238155491650105,
+  "latency_bs1_ms_p95": 4.145616083405912,
+  "throughput_bs32_samples_per_s": 1321.8187286270963,
+  "inference_peak_VRAM_GB": 0.629240832,
+  "params_total_M": 80.414937,
+  "trainable_params_M": 14.052057,
+  "train_peak_VRAM_GB": 1.861775872,
+  "train_time_s": 112.16331696510315
+ }
+}

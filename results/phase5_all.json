@@ -1,0 +1,302 @@
+{
+ "p1_img": {
+  "model": "img",
+  "pipeline": "p1",
+  "name": "p1_img_s1",
+  "full": {
+   "macroF1": 0.7227561327561328,
+   "acc": 0.7006369426751592
+  },
+  "half_imports": {
+   "macroF1": 0.7227561327561328,
+   "acc": 0.7006369426751592
+  },
+  "no_imports": {
+   "macroF1": 0.7227561327561328,
+   "acc": 0.7006369426751592
+  },
+  "latency_bs1_ms_median": 0.8749957196414471,
+  "latency_bs1_ms_p95": 1.1390860425308347,
+  "throughput_bs32_samples_per_s": 12399.810453235288,
+  "inference_peak_VRAM_GB": 0.194374656,
+  "params_total_M": 11.307993,
+  "trainable_params_M": 11.307993,
+  "train_peak_VRAM_GB": 0.602731008,
+  "train_time_s": 21.050214290618896
+ },
+ "p1_api": {
+  "model": "api",
+  "pipeline": "p1",
+  "name": "p1_api_s0.3",
+  "full": {
+   "macroF1": 0.7902592515843291,
+   "acc": 0.7834394904458599
+  },
+  "half_imports": {
+   "macroF1": 0.6822712255453675,
+   "acc": 0.6496815286624203
+  },
+  "no_imports": {
+   "macroF1": 0.004790419161676647,
+   "acc": 0.06369426751592357
+  },
+  "latency_bs1_ms_median": 1.9485082011669874,
+  "latency_bs1_ms_p95": 2.054501697421074,
+  "throughput_bs32_samples_per_s": 1590.0298799477807,
+  "inference_peak_VRAM_GB": 0.538218496,
+  "params_total_M": 66.861081,
+  "trainable_params_M": 0.498201,
+  "train_peak_VRAM_GB": 1.359217664,
+  "train_time_s": 120.72647786140442
+ },
+ "p1_concat": {
+  "model": "concat",
+  "pipeline": "p1",
+  "name": "p1_concat_s1",
+  "full": {
+   "macroF1": 0.7856718223403822,
+   "acc": 0.7261146496815286
+  },
+  "half_imports": {
+   "macroF1": 0.7363526615372459,
+   "acc": 0.6624203821656051
+  },
+  "no_imports": {
+   "macroF1": 0.5967043702771258,
+   "acc": 0.535031847133758
+  },
+  "latency_bs1_ms_median": 2.8228319715708494,
+  "latency_bs1_ms_p95": 2.867597108706832,
+  "throughput_bs32_samples_per_s": 1399.1373360055322,
+  "inference_peak_VRAM_GB": 0.618288128,
+  "params_total_M": 78.162393,
+  "trainable_params_M": 11.799513,
+  "train_peak_VRAM_GB": 1.761463808,
+  "train_time_s": 57.48151612281799
+ },
+ "p1_fusion": {
+  "model": "fusion",
+  "pipeline": "p1",
+  "name": "p1_fusion_s0.3",
+  "full": {
+   "macroF1": 0.7704833412201834,
+   "acc": 0.7388535031847133
+  },
+  "half_imports": {
+   "macroF1": 0.7749837297205717,
+   "acc": 0.7388535031847133
+  },
+  "no_imports": {
+   "macroF1": 0.650973264283609,
+   "acc": 0.6305732484076433
+  },
+  "latency_bs1_ms_median": 3.7238155491650105,
+  "latency_bs1_ms_p95": 4.145616083405912,
+  "throughput_bs32_samples_per_s": 1321.8187286270963,
+  "inference_peak_VRAM_GB": 0.629240832,
+  "params_total_M": 80.414937,
+  "trainable_params_M": 14.052057,
+  "train_peak_VRAM_GB": 1.861775872,
+  "train_time_s": 112.16331696510315
+ },
+ "p2_img": {
+  "model": "img",
+  "pipeline": "p2",
+  "name": "p2_img_s1",
+  "full": {
+   "macroF1": 0.7608246777377213,
+   "acc": 0.7452229299363057
+  },
+  "half_imports": {
+   "macroF1": 0.7608246777377213,
+   "acc": 0.7452229299363057
+  },
+  "no_imports": {
+   "macroF1": 0.7608246777377213,
+   "acc": 0.7452229299363057
+  },
+  "latency_bs1_ms_median": 2.3871399462223053,
+  "latency_bs1_ms_p95": 2.472200058400631,
+  "throughput_bs32_samples_per_s": 5966.473040118715,
+  "inference_peak_VRAM_GB": 0.214166528,
+  "params_total_M": 4.341333,
+  "trainable_params_M": 4.341333,
+  "train_peak_VRAM_GB": 1.533833728,
+  "train_time_s": 69.17114162445068
+ },
+ "p2_api": {
+  "model": "api",
+  "pipeline": "p2",
+  "name": "p2_api_s3",
+  "full": {
+   "macroF1": 0.774711799051818,
+   "acc": 0.7707006369426752
+  },
+  "half_imports": {
+   "macroF1": 0.5311219471670034,
+   "acc": 0.5222929936305732
+  },
+  "no_imports": {
+   "macroF1": 0.001987577639751553,
+   "acc": 0.025477707006369428
+  },
+  "latency_bs1_ms_median": 4.001935478299856,
+  "latency_bs1_ms_p95": 4.760292265564203,
+  "throughput_bs32_samples_per_s": 2156.686329663345,
+  "inference_peak_VRAM_GB": 0.28282112,
+  "params_total_M": 33.759897,
+  "trainable_params_M": 0.399897,
+  "train_peak_VRAM_GB": 1.235589632,
+  "train_time_s": 129.49452137947083
+ },
+ "p2_concat": {
+  "model": "concat",
+  "pipeline": "p2",
+  "name": "p2_concat_s3",
+  "full": {
+   "macroF1": 0.7308972131286399,
+   "acc": 0.7388535031847133
+  },
+  "half_imports": {
+   "macroF1": 0.7308972131286399,
+   "acc": 0.7388535031847133
+  },
+  "no_imports": {
+   "macroF1": 0.7308972131286399,
+   "acc": 0.7388535031847133
+  },
+  "latency_bs1_ms_median": 6.473689805716276,
+  "latency_bs1_ms_p95": 7.332943496294319,
+  "throughput_bs32_samples_per_s": 1571.8883096229988,
+  "inference_peak_VRAM_GB": 0.349881856,
+  "params_total_M": 38.094549,
+  "trainable_params_M": 4.734549,
+  "train_peak_VRAM_GB": 2.04019712,
+  "train_time_s": 146.8883261680603
+ },
+ "p2_fusion": {
+  "model": "fusion",
+  "pipeline": "p2",
+  "name": "p2_fusion_s1",
+  "full": {
+   "macroF1": 0.753114354244789,
+   "acc": 0.7452229299363057
+  },
+  "half_imports": {
+   "macroF1": 0.7454034806800763,
+   "acc": 0.7388535031847133
+  },
+  "no_imports": {
+   "macroF1": 0.5128459338827752,
+   "acc": 0.5222929936305732
+  },
+  "latency_bs1_ms_median": 7.219074061140418,
+  "latency_bs1_ms_p95": 9.86393322236836,
+  "throughput_bs32_samples_per_s": 1477.7206273049242,
+  "inference_peak_VRAM_GB": 0.362318336,
+  "params_total_M": 40.347093,
+  "trainable_params_M": 6.987093,
+  "train_peak_VRAM_GB": 2.161570816,
+  "train_time_s": 68.94726657867432
+ },
+ "p3_img": {
+  "model": "img",
+  "pipeline": "p3",
+  "name": "p3_img_s3",
+  "full": {
+   "macroF1": 0.6834156954156954,
+   "acc": 0.6815286624203821
+  },
+  "half_imports": {
+   "macroF1": 0.6834156954156954,
+   "acc": 0.6815286624203821
+  },
+  "no_imports": {
+   "macroF1": 0.6834156954156954,
+   "acc": 0.6815286624203821
+  },
+  "latency_bs1_ms_median": 1.8637229222804308,
+  "latency_bs1_ms_p95": 1.8867631442844868,
+  "throughput_bs32_samples_per_s": 9915.76538416308,
+  "inference_peak_VRAM_GB": 0.156397056,
+  "params_total_M": 3.224105,
+  "trainable_params_M": 3.224105,
+  "train_peak_VRAM_GB": 0.799194112,
+  "train_time_s": 61.20549941062927
+ },
+ "p3_api": {
+  "model": "api",
+  "pipeline": "p3",
+  "name": "p3_api_s3",
+  "full": {
+   "macroF1": 0.6725983919462181,
+   "acc": 0.6687898089171974
+  },
+  "half_imports": {
+   "macroF1": 0.5270717256599609,
+   "acc": 0.5222929936305732
+  },
+  "no_imports": {
+   "macroF1": 0.001987577639751553,
+   "acc": 0.025477707006369428
+  },
+  "latency_bs1_ms_median": 1.6165929846465588,
+  "latency_bs1_ms_p95": 1.6488652909174562,
+  "throughput_bs32_samples_per_s": 1633.7664032661883,
+  "inference_peak_VRAM_GB": 0.697818624,
+  "params_total_M": 14.516673,
+  "trainable_params_M": 0.166425,
+  "train_peak_VRAM_GB": 1.52876032,
+  "train_time_s": 119.14492845535278
+ },
+ "p3_concat": {
+  "model": "concat",
+  "pipeline": "p3",
+  "name": "p3_concat_s0.3",
+  "full": {
+   "macroF1": 0.7747463070125609,
+   "acc": 0.7898089171974523
+  },
+  "half_imports": {
+   "macroF1": 0.7509580484874602,
+   "acc": 0.7579617834394905
+  },
+  "no_imports": {
+   "macroF1": 0.7236571086292449,
+   "acc": 0.7070063694267515
+  },
+  "latency_bs1_ms_median": 3.7346859462559223,
+  "latency_bs1_ms_p95": 3.808370092883706,
+  "throughput_bs32_samples_per_s": 1407.4526235796643,
+  "inference_peak_VRAM_GB": 0.723948544,
+  "params_total_M": 17.734097,
+  "trainable_params_M": 3.383849,
+  "train_peak_VRAM_GB": 1.92950528,
+  "train_time_s": 162.3611340522766
+ },
+ "p3_fusion": {
+  "model": "fusion",
+  "pipeline": "p3",
+  "name": "p3_fusion_s1",
+  "full": {
+   "macroF1": 0.7392953507609724,
+   "acc": 0.7261146496815286
+  },
+  "half_imports": {
+   "macroF1": 0.7371111139451565,
+   "acc": 0.7261146496815286
+  },
+  "no_imports": {
+   "macroF1": 0.6742196400091137,
+   "acc": 0.6624203821656051
+  },
+  "latency_bs1_ms_median": 4.549913574010134,
+  "latency_bs1_ms_p95": 4.697640961967409,
+  "throughput_bs32_samples_per_s": 1328.2626649369483,
+  "inference_peak_VRAM_GB": 0.737395712,
+  "params_total_M": 19.986641,
+  "trainable_params_M": 5.636393,
+  "train_peak_VRAM_GB": 1.966873088,
+  "train_time_s": 128.11965465545654
+ }
+}

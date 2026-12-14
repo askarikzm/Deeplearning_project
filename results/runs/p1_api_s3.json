@@ -1,0 +1,37 @@
+{
+ "cfg": {
+  "mode": "api",
+  "epochs": 80,
+  "bs": 16,
+  "lr_head": 0.001,
+  "lr_cnn": 0.0003,
+  "lr_lora": 0.0005,
+  "scale": 3.0,
+  "cnn": "resnet18",
+  "txt": "distilbert",
+  "patience": 12,
+  "seed": 0,
+  "name": "p1_api_s3",
+  "eval_test": false,
+  "n_train": 736,
+  "n_val": 160,
+  "n_test": 157,
+  "maxlen": 384,
+  "split": "split_A",
+  "trainable_params": 498201
+ },
+ "res": {
+  "name": "p1_api_s3",
+  "mode": "api",
+  "cnn": "resnet18",
+  "txt": "distilbert",
+  "scale": 3.0,
+  "best_epoch": 51,
+  "val_macroF1": 0.7998072027432641,
+  "val_acc": 0.7875,
+  "train_time_s": 121.67928719520569,
+  "peak_vram_GB": 1.359217664,
+  "trainable_params": 498201,
+  "seed": 0
+ }
+}

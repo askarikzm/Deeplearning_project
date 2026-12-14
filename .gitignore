@@ -1,0 +1,15 @@
+raw/
+images/
+apis/
+splits/
+weights/
+*.pt
+*.npy
+*.npz
+*.safetensors
+*.exe
+*.7z
+*.zip
+.venv/
+__pycache__/
+.env

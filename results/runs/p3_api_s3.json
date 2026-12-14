@@ -1,0 +1,59 @@
+{
+ "cfg": {
+  "mode": "api",
+  "epochs": 80,
+  "bs": 16,
+  "lr_head": 0.001,
+  "lr_cnn": 0.0003,
+  "lr_lora": 0.0005,
+  "scale": 3.0,
+  "cnn": "mobilenet_v3_large",
+  "txt": "tinybert",
+  "patience": 12,
+  "seed": 0,
+  "name": "p3_api_s3",
+  "eval_test": false,
+  "n_train": 736,
+  "n_val": 160,
+  "n_test": 157,
+  "maxlen": 384,
+  "split": "split_A",
+  "trainable_params": 166425
+ },
+ "res": {
+  "name": "p3_api_s3",
+  "mode": "api",
+  "cnn": "mobilenet_v3_large",
+  "txt": "tinybert",
+  "scale": 3.0,
+  "best_epoch": 52,
+  "val_macroF1": 0.8097532415984428,
+  "val_acc": 0.79375,
+  "train_time_s": 119.14492845535278,
+  "peak_vram_GB": 1.52876032,
+  "trainable_params": 166425,
+  "seed": 0
+ },
+ "test_res": {
+  "name": "p3_api_s3",
+  "mode": "api",
+  "cnn": "mobilenet_v3_large",
+  "txt": "tinybert",
+  "scale": 3.0,
+  "best_epoch": 52,
+  "val_macroF1": 0.8097532415984428,
+  "test_macroF1": 0.6772599622599622,
+  "test_macroF1_ci95": [
+   0.579879678593003,
+   0.7208367367989225
+  ],
+  "test_acc": 0.6751592356687898,
+  "test_novel_api_n": 96,
+  "test_novel_api_macroF1": 0.29706349206349203,
+  "test_novel_api_acc": 0.4895833333333333,
+  "train_time_s": 119.14492845535278,
+  "peak_vram_GB": 1.52876032,
+  "trainable_params": 166425,
+  "seed": 0
+ }
+}

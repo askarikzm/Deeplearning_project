@@ -1,0 +1,37 @@
+{
+ "cfg": {
+  "mode": "concat",
+  "epochs": 80,
+  "bs": 16,
+  "lr_head": 0.001,
+  "lr_cnn": 0.0003,
+  "lr_lora": 0.0005,
+  "scale": 1.0,
+  "cnn": "mobilenet_v3_large",
+  "txt": "tinybert",
+  "patience": 12,
+  "seed": 0,
+  "name": "p3_concat_s1",
+  "eval_test": false,
+  "n_train": 736,
+  "n_val": 160,
+  "n_test": 157,
+  "maxlen": 384,
+  "split": "split_A",
+  "trainable_params": 3383849
+ },
+ "res": {
+  "name": "p3_concat_s1",
+  "mode": "concat",
+  "cnn": "mobilenet_v3_large",
+  "txt": "tinybert",
+  "scale": 1.0,
+  "best_epoch": 29,
+  "val_macroF1": 0.7983544800572663,
+  "val_acc": 0.79375,
+  "train_time_s": 95.72059869766235,
+  "peak_vram_GB": 1.92950528,
+  "trainable_params": 3383849,
+  "seed": 0
+ }
+}

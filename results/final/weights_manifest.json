@@ -1,0 +1,98 @@
+[
+ {
+  "key": "p1_img",
+  "file": "p1_img.pt",
+  "MB": 45.3,
+  "full_MB": 45.3,
+  "sha256": "426ea10dac2634a578a70cd0fe6f710a23de331b6aeb5bbc333ba0fa90307739",
+  "source_run": "p1_img_s1"
+ },
+ {
+  "key": "p1_api",
+  "file": "p1_api.pt",
+  "MB": 2.0,
+  "full_MB": 267.5,
+  "sha256": "055b00c22de9a226c2afce8855ee8a05c13424aa3bdd97f5b2e639b3450f7e87",
+  "source_run": "p1_api_s0.3"
+ },
+ {
+  "key": "p1_concat",
+  "file": "p1_concat.pt",
+  "MB": 47.3,
+  "full_MB": 312.8,
+  "sha256": "a4b9c079ac52c1bdf7aa5f91dd7de0dc6eaf1518bd51465dcac734c04abc5188",
+  "source_run": "p1_concat_s1"
+ },
+ {
+  "key": "p1_fusion",
+  "file": "p1_fusion.pt",
+  "MB": 56.3,
+  "full_MB": 321.8,
+  "sha256": "88f62395f7c768b61620c041275a594d59b81da0def3e8849c058a86cae9216c",
+  "source_run": "p1_fusion_s0.3"
+ },
+ {
+  "key": "p2_img",
+  "file": "p2_img.pt",
+  "MB": 17.6,
+  "full_MB": 17.7,
+  "sha256": "57f07e93d01d29344132dbef764745ff266674ec93ba34164e805e6d88be54b3",
+  "source_run": "p2_img_s1"
+ },
+ {
+  "key": "p2_api",
+  "file": "p2_api.pt",
+  "MB": 1.6,
+  "full_MB": 135.2,
+  "sha256": "7b058b6f5190f9e47c94e321e2057b09d6dd302f45d30a53f95fe8e8d96c5418",
+  "source_run": "p2_api_s3"
+ },
+ {
+  "key": "p2_concat",
+  "file": "p2_concat.pt",
+  "MB": 19.2,
+  "full_MB": 152.8,
+  "sha256": "cf3c26ed86e506f2959d7f4b3ad9837080ca246e40e556baa13812cbbb7531cc",
+  "source_run": "p2_concat_s3"
+ },
+ {
+  "key": "p2_fusion",
+  "file": "p2_fusion.pt",
+  "MB": 28.3,
+  "full_MB": 161.8,
+  "sha256": "42c8a4ff02520601e8f49b5938c160973c9abf1d508a77b3b347ea6e5df36289",
+  "source_run": "p2_fusion_s1"
+ },
+ {
+  "key": "p3_img",
+  "file": "p3_img.pt",
+  "MB": 13.1,
+  "full_MB": 13.1,
+  "sha256": "0ffc9273e3ed8f4d0c35c40ee8a78de38aa5ae7db9c00e286da6e1baf7b5d970",
+  "source_run": "p3_img_s3"
+ },
+ {
+  "key": "p3_api",
+  "file": "p3_api.pt",
+  "MB": 0.7,
+  "full_MB": 58.1,
+  "sha256": "7e96f3f0c623b1e068d5c4222ecc0f4ba8bdb9ef0313d297e2ac0cd680fcaebe",
+  "source_run": "p3_api_s3"
+ },
+ {
+  "key": "p3_concat",
+  "file": "p3_concat.pt",
+  "MB": 13.7,
+  "full_MB": 71.2,
+  "sha256": "91124cb0ff1470c9401e1c7ed1beb763651ffe924130b8b7a948db550ce91d23",
+  "source_run": "p3_concat_s0.3"
+ },
+ {
+  "key": "p3_fusion",
+  "file": "p3_fusion.pt",
+  "MB": 22.8,
+  "full_MB": 80.2,
+  "sha256": "54683eb81c6b0e1d4e20c29feaacc412c3cbe0dd3686d1eccfb3c58584395c79",
+  "source_run": "p3_fusion_s1"
+ }
+]

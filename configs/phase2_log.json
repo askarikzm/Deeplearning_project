@@ -1,0 +1,52 @@
+{
+ "start": 1068,
+ "dropped_pefile_error": 0,
+ "dropped_no_imports": 11,
+ "dropped_dup_file_hash": 0,
+ "dropped_dup_image": 4,
+ "info_same_family_identical_api_set_kept": 607,
+ "kept": 1053,
+ "split_date_ranges": {
+  "train": [
+   "2012-05",
+   "2020-04"
+  ],
+  "val": [
+   "2020-04",
+   "2020-08"
+  ],
+  "test": [
+   "2020-08",
+   "2021-03"
+  ]
+ },
+ "split_sizes": {
+  "train": 737,
+  "test": 159,
+  "val": 157
+ },
+ "seed": 0,
+ "families_missing_from_train": [
+  "egregor"
+ ],
+ "families_missing_from_test": [
+  "artradownloader",
+  "azorult",
+  "bazarbackdoor",
+  "dreambot",
+  "gandcrab",
+  "indigodrop",
+  "locky",
+  "maze",
+  "peppyrat",
+  "phorpiex",
+  "redaman",
+  "seduploader",
+  "shamoon",
+  "turnedup",
+  "valak",
+  "zegost"
+ ],
+ "api_len_median": 95.0,
+ "api_len_max": 723
+}

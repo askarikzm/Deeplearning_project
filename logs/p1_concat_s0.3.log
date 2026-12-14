@@ -1,0 +1,29 @@
+CONFIG {"mode": "concat", "epochs": 80, "bs": 16, "lr_head": 0.001, "lr_cnn": 0.0003, "lr_lora": 0.0005, "scale": 0.3, "cnn": "resnet18", "txt": "distilbert", "patience": 12, "seed": 0, "name": "p1_concat_s0.3", "eval_test": false, "n_train": 736, "n_val": 160, "n_test": 157, "maxlen": 384, "split": "split_A", "trainable_params": 11799513}
+ep1 loss 3.2499 val_macroF1 0.0339 val_acc 0.0750
+ep2 loss 3.2131 val_macroF1 0.0857 val_acc 0.2125
+ep3 loss 3.1284 val_macroF1 0.1076 val_acc 0.2500
+ep4 loss 2.9900 val_macroF1 0.1839 val_acc 0.3250
+ep5 loss 2.7322 val_macroF1 0.4969 val_acc 0.5563
+ep6 loss 2.3536 val_macroF1 0.5800 val_acc 0.5625
+ep7 loss 1.9602 val_macroF1 0.6001 val_acc 0.5813
+ep8 loss 1.5659 val_macroF1 0.6847 val_acc 0.6813
+ep9 loss 1.2871 val_macroF1 0.7532 val_acc 0.7625
+ep10 loss 1.0359 val_macroF1 0.7237 val_acc 0.7250
+ep11 loss 0.8581 val_macroF1 0.7158 val_acc 0.7438
+ep12 loss 0.7740 val_macroF1 0.7512 val_acc 0.7625
+ep13 loss 0.6911 val_macroF1 0.7412 val_acc 0.7688
+ep14 loss 0.6357 val_macroF1 0.7811 val_acc 0.7937
+ep15 loss 0.5861 val_macroF1 0.7635 val_acc 0.7875
+ep16 loss 0.5590 val_macroF1 0.7316 val_acc 0.7625
+ep17 loss 0.5587 val_macroF1 0.7655 val_acc 0.7812
+ep18 loss 0.5253 val_macroF1 0.7250 val_acc 0.7438
+ep19 loss 0.4969 val_macroF1 0.7638 val_acc 0.7688
+ep20 loss 0.4948 val_macroF1 0.7793 val_acc 0.7875
+ep21 loss 0.4837 val_macroF1 0.7587 val_acc 0.7812
+ep22 loss 0.4851 val_macroF1 0.7628 val_acc 0.7875
+ep23 loss 0.4693 val_macroF1 0.7647 val_acc 0.7875
+ep24 loss 0.4636 val_macroF1 0.7800 val_acc 0.8000
+ep25 loss 0.4550 val_macroF1 0.7655 val_acc 0.7937
+ep26 loss 0.4529 val_macroF1 0.7507 val_acc 0.7500
+early stop
+VAL_RESULT {"name": "p1_concat_s0.3", "mode": "concat", "cnn": "resnet18", "txt": "distilbert", "scale": 0.3, "best_epoch": 14, "val_macroF1": 0.7810516213367579, "val_acc": 0.79375, "train_time_s": 64.77254939079285, "peak_vram_GB": 1.761463808, "trainable_params": 11799513, "seed": 0}

@@ -1,0 +1,37 @@
+{
+ "cfg": {
+  "mode": "img",
+  "epochs": 100,
+  "bs": 32,
+  "lr_head": 0.001,
+  "lr_cnn": 0.0003,
+  "lr_lora": 0.0005,
+  "scale": 0.3,
+  "cnn": "mobilenet_v3_large",
+  "txt": "tinybert",
+  "patience": 12,
+  "seed": 0,
+  "name": "p3_img_s0.3",
+  "eval_test": false,
+  "n_train": 736,
+  "n_val": 160,
+  "n_test": 157,
+  "maxlen": 384,
+  "split": "split_A",
+  "trainable_params": 3224105
+ },
+ "res": {
+  "name": "p3_img_s0.3",
+  "mode": "img",
+  "cnn": "mobilenet_v3_large",
+  "txt": "tinybert",
+  "scale": 0.3,
+  "best_epoch": 57,
+  "val_macroF1": 0.7852156522931724,
+  "val_acc": 0.775,
+  "train_time_s": 69.34409189224243,
+  "peak_vram_GB": 0.799194112,
+  "trainable_params": 3224105,
+  "seed": 0
+ }
+}

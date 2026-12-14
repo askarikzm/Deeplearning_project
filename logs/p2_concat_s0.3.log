@@ -1,0 +1,39 @@
+CONFIG {"mode": "concat", "epochs": 80, "bs": 16, "lr_head": 0.001, "lr_cnn": 0.0003, "lr_lora": 0.0005, "scale": 0.3, "cnn": "efficientnet_b0", "txt": "minilm", "patience": 12, "seed": 0, "name": "p2_concat_s0.3", "eval_test": false, "n_train": 736, "n_val": 160, "n_test": 157, "maxlen": 384, "split": "split_A", "trainable_params": 4734549}
+ep1 loss 3.2458 val_macroF1 0.0057 val_acc 0.0063
+ep2 loss 3.2213 val_macroF1 0.0241 val_acc 0.0875
+ep3 loss 3.1815 val_macroF1 0.0110 val_acc 0.1375
+ep4 loss 3.1171 val_macroF1 0.1359 val_acc 0.2625
+ep5 loss 3.0080 val_macroF1 0.1644 val_acc 0.2875
+ep6 loss 2.8044 val_macroF1 0.3943 val_acc 0.4688
+ep7 loss 2.4478 val_macroF1 0.4787 val_acc 0.5188
+ep8 loss 2.0577 val_macroF1 0.5553 val_acc 0.5875
+ep9 loss 1.7555 val_macroF1 0.5615 val_acc 0.5750
+ep10 loss 1.4854 val_macroF1 0.6122 val_acc 0.6375
+ep11 loss 1.3052 val_macroF1 0.6679 val_acc 0.6875
+ep12 loss 1.1960 val_macroF1 0.6808 val_acc 0.7125
+ep13 loss 1.0307 val_macroF1 0.7180 val_acc 0.7312
+ep14 loss 0.9829 val_macroF1 0.7598 val_acc 0.7750
+ep15 loss 0.8694 val_macroF1 0.7489 val_acc 0.7750
+ep16 loss 0.8311 val_macroF1 0.7167 val_acc 0.7438
+ep17 loss 0.7574 val_macroF1 0.7296 val_acc 0.7562
+ep18 loss 0.7035 val_macroF1 0.7300 val_acc 0.7438
+ep19 loss 0.6767 val_macroF1 0.7404 val_acc 0.7562
+ep20 loss 0.6473 val_macroF1 0.7334 val_acc 0.7562
+ep21 loss 0.6075 val_macroF1 0.7225 val_acc 0.7438
+ep22 loss 0.5900 val_macroF1 0.7543 val_acc 0.7750
+ep23 loss 0.5661 val_macroF1 0.7233 val_acc 0.7500
+ep24 loss 0.5708 val_macroF1 0.7863 val_acc 0.7937
+ep25 loss 0.5402 val_macroF1 0.7515 val_acc 0.7750
+ep26 loss 0.5305 val_macroF1 0.7622 val_acc 0.7875
+ep27 loss 0.5283 val_macroF1 0.7752 val_acc 0.7875
+ep28 loss 0.5178 val_macroF1 0.7404 val_acc 0.7562
+ep29 loss 0.5341 val_macroF1 0.7548 val_acc 0.7562
+ep30 loss 0.4869 val_macroF1 0.7673 val_acc 0.7750
+ep31 loss 0.4897 val_macroF1 0.7374 val_acc 0.7688
+ep32 loss 0.4984 val_macroF1 0.7679 val_acc 0.7812
+ep33 loss 0.4758 val_macroF1 0.7456 val_acc 0.7625
+ep34 loss 0.4765 val_macroF1 0.7560 val_acc 0.7688
+ep35 loss 0.4784 val_macroF1 0.7418 val_acc 0.7625
+ep36 loss 0.4713 val_macroF1 0.7305 val_acc 0.7562
+early stop
+VAL_RESULT {"name": "p2_concat_s0.3", "mode": "concat", "cnn": "efficientnet_b0", "txt": "minilm", "scale": 0.3, "best_epoch": 24, "val_macroF1": 0.7862890910259331, "val_acc": 0.79375, "train_time_s": 106.00270414352417, "peak_vram_GB": 2.04019712, "trainable_params": 4734549, "seed": 0}

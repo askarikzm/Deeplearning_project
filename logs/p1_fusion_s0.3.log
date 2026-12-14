@@ -1,0 +1,43 @@
+CONFIG {"mode": "fusion", "epochs": 80, "bs": 16, "lr_head": 0.001, "lr_cnn": 0.0003, "lr_lora": 0.0005, "scale": 0.3, "cnn": "resnet18", "txt": "distilbert", "patience": 12, "seed": 0, "name": "p1_fusion_s0.3", "eval_test": false, "n_train": 736, "n_val": 160, "n_test": 157, "maxlen": 384, "split": "split_A", "trainable_params": 14052057}
+ep1 loss 3.2470 val_macroF1 0.0303 val_acc 0.0750
+ep2 loss 3.1559 val_macroF1 0.0731 val_acc 0.2188
+ep3 loss 3.0339 val_macroF1 0.2471 val_acc 0.3500
+ep4 loss 2.7714 val_macroF1 0.4761 val_acc 0.5375
+ep5 loss 2.3626 val_macroF1 0.5810 val_acc 0.5938
+ep6 loss 1.9419 val_macroF1 0.6434 val_acc 0.6750
+ep7 loss 1.5253 val_macroF1 0.7092 val_acc 0.7250
+ep8 loss 1.1884 val_macroF1 0.7390 val_acc 0.7625
+ep9 loss 1.0130 val_macroF1 0.7334 val_acc 0.7250
+ep10 loss 0.8649 val_macroF1 0.7978 val_acc 0.7750
+ep11 loss 0.7845 val_macroF1 0.7164 val_acc 0.7000
+ep12 loss 0.6730 val_macroF1 0.7128 val_acc 0.7125
+ep13 loss 0.6211 val_macroF1 0.7489 val_acc 0.7250
+ep14 loss 0.6117 val_macroF1 0.7697 val_acc 0.7750
+ep15 loss 0.6066 val_macroF1 0.7833 val_acc 0.7812
+ep16 loss 0.5373 val_macroF1 0.7510 val_acc 0.7375
+ep17 loss 0.5067 val_macroF1 0.7775 val_acc 0.7625
+ep18 loss 0.5701 val_macroF1 0.7762 val_acc 0.7688
+ep19 loss 0.5021 val_macroF1 0.8097 val_acc 0.8063
+ep20 loss 0.4864 val_macroF1 0.7588 val_acc 0.7812
+ep21 loss 0.4849 val_macroF1 0.7806 val_acc 0.8125
+ep22 loss 0.4704 val_macroF1 0.7635 val_acc 0.7750
+ep23 loss 0.4614 val_macroF1 0.7714 val_acc 0.7812
+ep24 loss 0.4404 val_macroF1 0.8063 val_acc 0.8063
+ep25 loss 0.4309 val_macroF1 0.7981 val_acc 0.7875
+ep26 loss 0.4203 val_macroF1 0.7966 val_acc 0.7812
+ep27 loss 0.4151 val_macroF1 0.8106 val_acc 0.8000
+ep28 loss 0.4215 val_macroF1 0.8217 val_acc 0.8187
+ep29 loss 0.4154 val_macroF1 0.7670 val_acc 0.7750
+ep30 loss 0.4285 val_macroF1 0.8030 val_acc 0.7875
+ep31 loss 0.4255 val_macroF1 0.7849 val_acc 0.7812
+ep32 loss 0.4137 val_macroF1 0.7672 val_acc 0.7812
+ep33 loss 0.4054 val_macroF1 0.7941 val_acc 0.8187
+ep34 loss 0.4004 val_macroF1 0.8064 val_acc 0.8250
+ep35 loss 0.4053 val_macroF1 0.8188 val_acc 0.8250
+ep36 loss 0.4042 val_macroF1 0.8045 val_acc 0.8063
+ep37 loss 0.4000 val_macroF1 0.7789 val_acc 0.7875
+ep38 loss 0.3969 val_macroF1 0.8118 val_acc 0.8063
+ep39 loss 0.3953 val_macroF1 0.8138 val_acc 0.8063
+ep40 loss 0.3959 val_macroF1 0.8124 val_acc 0.8187
+early stop
+VAL_RESULT {"name": "p1_fusion_s0.3", "mode": "fusion", "cnn": "resnet18", "txt": "distilbert", "scale": 0.3, "best_epoch": 28, "val_macroF1": 0.8216810469224263, "val_acc": 0.81875, "train_time_s": 112.16331696510315, "peak_vram_GB": 1.861775872, "trainable_params": 14052057, "seed": 0}

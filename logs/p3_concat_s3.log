@@ -1,0 +1,32 @@
+CONFIG {"mode": "concat", "epochs": 80, "bs": 16, "lr_head": 0.001, "lr_cnn": 0.0003, "lr_lora": 0.0005, "scale": 3.0, "cnn": "mobilenet_v3_large", "txt": "tinybert", "patience": 12, "seed": 0, "name": "p3_concat_s3", "eval_test": false, "n_train": 736, "n_val": 160, "n_test": 157, "maxlen": 384, "split": "split_A", "trainable_params": 3383849}
+ep1 loss 3.1808 val_macroF1 0.0182 val_acc 0.1437
+ep2 loss 2.9111 val_macroF1 0.0736 val_acc 0.2250
+ep3 loss 2.3456 val_macroF1 0.3056 val_acc 0.3375
+ep4 loss 1.7761 val_macroF1 0.5216 val_acc 0.5563
+ep5 loss 1.3845 val_macroF1 0.4204 val_acc 0.3875
+ep6 loss 1.1996 val_macroF1 0.5488 val_acc 0.5500
+ep7 loss 1.0641 val_macroF1 0.4943 val_acc 0.4750
+ep8 loss 1.0121 val_macroF1 0.6436 val_acc 0.6375
+ep9 loss 0.9606 val_macroF1 0.4395 val_acc 0.3937
+ep10 loss 1.0358 val_macroF1 0.4941 val_acc 0.5312
+ep11 loss 0.9730 val_macroF1 0.4351 val_acc 0.4813
+ep12 loss 0.9922 val_macroF1 0.5391 val_acc 0.5375
+ep13 loss 0.9113 val_macroF1 0.5870 val_acc 0.5500
+ep14 loss 0.8910 val_macroF1 0.5802 val_acc 0.6312
+ep15 loss 0.8707 val_macroF1 0.6035 val_acc 0.5938
+ep16 loss 0.8495 val_macroF1 0.6256 val_acc 0.6250
+ep17 loss 0.8011 val_macroF1 0.7678 val_acc 0.7625
+ep18 loss 0.7682 val_macroF1 0.6863 val_acc 0.6750
+ep19 loss 0.7825 val_macroF1 0.7576 val_acc 0.7562
+ep20 loss 0.7321 val_macroF1 0.7270 val_acc 0.7375
+ep21 loss 0.7490 val_macroF1 0.7251 val_acc 0.7188
+ep22 loss 0.7148 val_macroF1 0.7164 val_acc 0.7312
+ep23 loss 0.6837 val_macroF1 0.7135 val_acc 0.7188
+ep24 loss 0.6558 val_macroF1 0.7348 val_acc 0.7125
+ep25 loss 0.6573 val_macroF1 0.7183 val_acc 0.7188
+ep26 loss 0.6007 val_macroF1 0.6940 val_acc 0.6937
+ep27 loss 0.6310 val_macroF1 0.7351 val_acc 0.7438
+ep28 loss 0.5827 val_macroF1 0.7405 val_acc 0.7312
+ep29 loss 0.5618 val_macroF1 0.7417 val_acc 0.7438
+early stop
+VAL_RESULT {"name": "p3_concat_s3", "mode": "concat", "cnn": "mobilenet_v3_large", "txt": "tinybert", "scale": 3.0, "best_epoch": 17, "val_macroF1": 0.7677705482595125, "val_acc": 0.7625, "train_time_s": 66.71615314483643, "peak_vram_GB": 1.92950528, "trainable_params": 3383849, "seed": 0}

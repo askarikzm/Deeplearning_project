@@ -1,0 +1,67 @@
+{
+ "seed": 0,
+ "split_A": {
+  "sizes": {
+   "train": 736,
+   "val": 160,
+   "test": 157
+  },
+  "fams_missing_train": [],
+  "fams_missing_val": [],
+  "fams_missing_test": [],
+  "min_test": 4,
+  "min_val": 3,
+  "dates_train": [
+   "2012-05",
+   "2020-10"
+  ],
+  "dates_val": [
+   "2015-01",
+   "2020-11"
+  ],
+  "dates_test": [
+   "2015-08",
+   "2021-03"
+  ]
+ },
+ "split_G": {
+  "sizes": {
+   "train": 802,
+   "test": 128,
+   "val": 123
+  },
+  "fams_missing_train": [],
+  "fams_missing_val": [
+   "azorult",
+   "crat",
+   "egregor",
+   "indigodrop",
+   "peppyrat",
+   "ryuk",
+   "turnedup",
+   "valak"
+  ],
+  "fams_missing_test": [
+   "egregor",
+   "peppyrat",
+   "valak"
+  ],
+  "min_test": 0,
+  "min_val": 0,
+  "dates_train": [
+   "2012-05",
+   "2020-11"
+  ],
+  "dates_val": [
+   "2015-12",
+   "2020-11"
+  ],
+  "dates_test": [
+   "2016-06",
+   "2021-03"
+  ]
+ },
+ "A_test_total": 157,
+ "A_test_novel_api": 96,
+ "A_test_pct_api_seen_in_train": 38.9
+}

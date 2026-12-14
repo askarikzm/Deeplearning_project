@@ -1,0 +1,59 @@
+{
+ "cfg": {
+  "mode": "api",
+  "epochs": 80,
+  "bs": 16,
+  "lr_head": 0.001,
+  "lr_cnn": 0.0003,
+  "lr_lora": 0.0005,
+  "scale": 0.3,
+  "cnn": "resnet18",
+  "txt": "distilbert",
+  "patience": 12,
+  "seed": 0,
+  "name": "p1_api_s0.3",
+  "eval_test": false,
+  "n_train": 736,
+  "n_val": 160,
+  "n_test": 157,
+  "maxlen": 384,
+  "split": "split_A",
+  "trainable_params": 498201
+ },
+ "res": {
+  "name": "p1_api_s0.3",
+  "mode": "api",
+  "cnn": "resnet18",
+  "txt": "distilbert",
+  "scale": 0.3,
+  "best_epoch": 47,
+  "val_macroF1": 0.8202979242979243,
+  "val_acc": 0.8125,
+  "train_time_s": 120.72647786140442,
+  "peak_vram_GB": 1.359217664,
+  "trainable_params": 498201,
+  "seed": 0
+ },
+ "test_res": {
+  "name": "p1_api_s0.3",
+  "mode": "api",
+  "cnn": "resnet18",
+  "txt": "distilbert",
+  "scale": 0.3,
+  "best_epoch": 47,
+  "val_macroF1": 0.8202979242979243,
+  "test_macroF1": 0.7902592515843291,
+  "test_macroF1_ci95": [
+   0.6986482210455991,
+   0.82830867967019
+  ],
+  "test_acc": 0.7834394904458599,
+  "test_novel_api_n": 96,
+  "test_novel_api_macroF1": 0.42387585720093457,
+  "test_novel_api_acc": 0.6458333333333334,
+  "train_time_s": 120.72647786140442,
+  "peak_vram_GB": 1.359217664,
+  "trainable_params": 498201,
+  "seed": 0
+ }
+}

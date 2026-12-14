@@ -1,0 +1,14 @@
+{
+ "p1_img": "p1_img_s1",
+ "p1_api": "p1_api_s0.3",
+ "p1_concat": "p1_concat_s1",
+ "p1_fusion": "p1_fusion_s0.3",
+ "p2_img": "p2_img_s1",
+ "p2_api": "p2_api_s3",
+ "p2_concat": "p2_concat_s3",
+ "p2_fusion": "p2_fusion_s1",
+ "p3_img": "p3_img_s3",
+ "p3_api": "p3_api_s3",
+ "p3_concat": "p3_concat_s0.3",
+ "p3_fusion": "p3_fusion_s1"
+}

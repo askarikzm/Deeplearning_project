@@ -1,0 +1,31 @@
+CONFIG {"mode": "api", "epochs": 80, "bs": 16, "lr_head": 0.001, "lr_cnn": 0.0003, "lr_lora": 0.0005, "scale": 1.0, "cnn": "resnet18", "txt": "distilbert", "patience": 12, "seed": 0, "name": "p1_api_s1", "eval_test": false, "n_train": 736, "n_val": 160, "n_test": 157, "maxlen": 384, "split": "split_A", "trainable_params": 498201}
+ep1 loss 3.2331 val_macroF1 0.0502 val_acc 0.2000
+ep2 loss 3.2124 val_macroF1 0.0502 val_acc 0.2000
+ep3 loss 3.1890 val_macroF1 0.0414 val_acc 0.2000
+ep4 loss 3.1228 val_macroF1 0.0705 val_acc 0.2313
+ep5 loss 3.0141 val_macroF1 0.1213 val_acc 0.2687
+ep6 loss 2.8491 val_macroF1 0.1995 val_acc 0.3250
+ep7 loss 2.5279 val_macroF1 0.3446 val_acc 0.4313
+ep8 loss 2.0149 val_macroF1 0.5066 val_acc 0.5188
+ep9 loss 1.5803 val_macroF1 0.5634 val_acc 0.5687
+ep10 loss 1.3437 val_macroF1 0.6234 val_acc 0.6375
+ep11 loss 1.2292 val_macroF1 0.6884 val_acc 0.6813
+ep12 loss 1.0896 val_macroF1 0.6596 val_acc 0.6375
+ep13 loss 0.9985 val_macroF1 0.6995 val_acc 0.6937
+ep14 loss 0.9684 val_macroF1 0.6694 val_acc 0.6875
+ep15 loss 0.9004 val_macroF1 0.6921 val_acc 0.6875
+ep16 loss 0.8384 val_macroF1 0.7723 val_acc 0.7438
+ep17 loss 0.8033 val_macroF1 0.7688 val_acc 0.7625
+ep18 loss 0.7750 val_macroF1 0.7431 val_acc 0.7312
+ep19 loss 0.7369 val_macroF1 0.7157 val_acc 0.7312
+ep20 loss 0.7035 val_macroF1 0.7446 val_acc 0.7375
+ep21 loss 0.7064 val_macroF1 0.7499 val_acc 0.7375
+ep22 loss 0.6527 val_macroF1 0.7548 val_acc 0.7562
+ep23 loss 0.6483 val_macroF1 0.7354 val_acc 0.7125
+ep24 loss 0.6464 val_macroF1 0.7564 val_acc 0.7438
+ep25 loss 0.6251 val_macroF1 0.7505 val_acc 0.7375
+ep26 loss 0.6126 val_macroF1 0.7286 val_acc 0.7312
+ep27 loss 0.5990 val_macroF1 0.7568 val_acc 0.7375
+ep28 loss 0.5688 val_macroF1 0.7359 val_acc 0.7312
+early stop
+VAL_RESULT {"name": "p1_api_s1", "mode": "api", "cnn": "resnet18", "txt": "distilbert", "scale": 1.0, "best_epoch": 16, "val_macroF1": 0.7722829654454368, "val_acc": 0.74375, "train_time_s": 60.539217472076416, "peak_vram_GB": 1.359217664, "trainable_params": 498201, "seed": 0}
